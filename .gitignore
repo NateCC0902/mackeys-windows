@@ -1,0 +1,5 @@
+# AutoHotkey / Windows cruft
+*.ini
+Thumbs.db
+desktop.ini
+*.exe
