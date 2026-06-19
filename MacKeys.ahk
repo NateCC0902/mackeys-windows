@@ -109,6 +109,9 @@ CycleAppWindows() {
 #[::Send("!{Left}")
 #]::Send("!{Right}")
 
+; --- 4b) Input language switch (Ctrl+Space -> Win+Space, like macOS) ---
+^Space::Send("#{Space}")
+
 ; --- 5) Quick in-place toggle (works even while suspended) ---
 #SuspendExempt true
 ^#+m:: {
